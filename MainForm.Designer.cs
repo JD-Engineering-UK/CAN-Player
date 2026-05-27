@@ -138,6 +138,7 @@
             // 
             // PlayBackSettingsGroup
             // 
+            PlayBackSettingsGroup.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             PlayBackSettingsGroup.Controls.Add(endTimeBox);
             PlayBackSettingsGroup.Controls.Add(startTimeBox);
             PlayBackSettingsGroup.Controls.Add(repeatCheckbox);
@@ -205,6 +206,7 @@
             // 
             // FileInfoGroup
             // 
+            FileInfoGroup.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             FileInfoGroup.Location = new Point(248, 12);
             FileInfoGroup.Name = "FileInfoGroup";
             FileInfoGroup.Size = new Size(540, 348);
@@ -214,6 +216,7 @@
             // 
             // PlayStopBtn
             // 
+            PlayStopBtn.Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             PlayStopBtn.Font = new Font("Segoe UI", 21.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             PlayStopBtn.Location = new Point(248, 366);
             PlayStopBtn.Name = "PlayStopBtn";
@@ -225,6 +228,7 @@
             // 
             // LoadProgress
             // 
+            LoadProgress.Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             LoadProgress.Location = new Point(248, 366);
             LoadProgress.Name = "LoadProgress";
             LoadProgress.Size = new Size(540, 72);
@@ -243,6 +247,7 @@
             Controls.Add(BaudRateSettingsBox);
             Controls.Add(fileSelectBtn);
             Controls.Add(fileLabel);
+            MinimumSize = new Size(500, 489);
             Name = "MainForm";
             Text = "CAN Player";
             FormClosing += OnFormClosing;

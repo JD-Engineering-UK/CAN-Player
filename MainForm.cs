@@ -186,13 +186,6 @@ namespace CAN_Player
                     break;
                 case WorkerState.Loading:
                     LoadProgress.Value = e.ProgressPercentage;
-                    if (e.ProgressPercentage == 100)
-                    {
-                        LockControls(false);
-                        ShowLoading(false);
-                        fileSelectBtn.Enabled = true;
-                        LoadProgress.Value = 0;
-                    }
                     break;
                 case WorkerState.Playing:
                     break;
